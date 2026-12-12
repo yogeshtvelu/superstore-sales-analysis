@@ -1,0 +1,15 @@
+Project: Superstore Sales Analysis
+Dataset: Superstore Sales (Kaggle)
+Tool: Google Sheets
+
+Question 1: Which region has the highest sales?
+Answer: West ($710,219.68). South is the lowest ($389,151.46).
+Total sales: $2,261,536.78
+
+Question 2: Which category earns the most?
+Answer: Technology ($827,455.87). Office Supplies is the lowest ($705,422.33).
+
+
+Question 3: Which year had the highest sales?
+Answer: 2018 ($722,052.02). 2016 was the lowest ($459,436.01).
+Sales dipped slightly from 2015 to 2016, then grew strongly in 2017 and 2018.
