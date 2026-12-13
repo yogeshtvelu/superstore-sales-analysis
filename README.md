@@ -38,5 +38,9 @@ Consumer ($1,148,060.53), about 50.8% of total sales. Corporate is second (30.4%
 
 ![Segment sales](segment_sales%20segment_chart.png)
 
-## Next step
-Rebuilding this analysis as an interactive dashboard in Power BI.
+## Power BI Dashboard
+I rebuilt the same analysis as an interactive dashboard in Power BI. I loaded the data with Power Query, checked that the dates were read correctly, and built five visuals: total sales card, sales by region, sales by segment, sales trend by year, and a category slicer. Clicking a category filters every chart at once. The total (2.26M) matches my Google Sheets result.
+
+![Power BI dashboard](powerbi_dashboard.png)
+
+**Power BI file:** [superstore_dashboard.pbix](superstore_dashboard.pbix) (open it with Power BI Desktop)
